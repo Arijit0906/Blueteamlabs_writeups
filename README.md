@@ -1,2 +1,24 @@
 # Blueteamlabs_writeups
-A portfolio of defensive cybersecurity challenges and SOC investigation write-ups from Blue Team Labs Online.
+A portfolio of defensive cybersecurity challenges and SOC investigation write-ups from [Blue Team Labs Online](https://blueteamlabs.online/).
+
+## About These Labs
+These labs simulate real-world Security Operations Center (SOC) scenarios and defensive security tasks. Each write-up documents my methodology, queries, and findings across core blue team domains—including **SIEM log analysis, digital forensics, network traffic analysis, threat intelligence, and incident response**.
+
+> **Note:** In accordance with BTLO's Terms of Service, write-ups are published only for retired challenges and investigations.
+
+---
+
+## Challenges
+
+| Challenge Name | Category | Tools Used | Write-up |
+| :--- | :--- | :--- | :--- |
+| Employee of the Year | Digital Forensics | ExifTool | [View](./challenges/Employee-Of-The-Year.md) |
+| *Next Challenge Name* | *Category* | *Tools* | *[View](./challenges/File-Name.md)* |
+
+---
+
+## Investigations
+
+| Investigation Name | Category | Tools Used | Write-up |
+| :--- | :--- | :--- | :--- |
+| *First Investigation Name* | *Incident Response* | *Splunk, Wireshark* | *[View](./investigations/File-Name.md)* |

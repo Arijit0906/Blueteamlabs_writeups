@@ -14,8 +14,8 @@ These labs simulate real-world Security Operations Center (SOC) scenarios and de
 | :--- | :--- | :--- | :--- |
 | Network Analysis - Web shell | Packet Analysis | Wireshark | [View](./Challenges/Network_Analysis_Web_shell.md) |
 | Log Analysis – Sysmon | Log Analysis | Mousepad/Notepad | [View](./Challenges/Log_Analysis_Sysmon.md) |
-| Network Analysis - Ransomware | *Packet Analysis* | *Wireshark/VirusTotal* | *[View](./Challenges/Network_Analysis_Ransomware.md)* |
-| *Next Challenge Name* | *Category* | *Tools* | *[View](./challenges/File-Name.md)* |
+| Network Analysis - Ransomware | *Packet Analysis* | *Wireshark, VirusTotal* | *[View](./Challenges/Network_Analysis_Ransomware.md)* |
+| Network Analysis–Malware Compromise | Packet Analysis | *Wireshark, A-Packets* | *[View](./Challenges/Malware_Comp_Challenge.md)* |
 ---
 
 ## Investigations

@@ -16,6 +16,8 @@ These labs simulate real-world Security Operations Center (SOC) scenarios and de
 | Log Analysis – Sysmon | Log Analysis | Mousepad/Notepad | [View](./Challenges/Log_Analysis_Sysmon.md) |
 | Network Analysis - Ransomware | *Packet Analysis* | *Wireshark, VirusTotal* | *[View](./Challenges/Network_Analysis_Ransomware.md)* |
 | Network Analysis–Malware Compromise | Packet Analysis | *Wireshark, A-Packets* | *[View](./Challenges/Malware_Comp_Challenge.md)* |
+|Secrets - Incident Response Lab | Incident Response | *Base64, Hashcat* | *[View](./Challenges/Serets_IR_Lab.md)* |
+
 ---
 
 ## Investigations
